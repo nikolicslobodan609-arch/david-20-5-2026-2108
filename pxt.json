@@ -1,5 +1,6 @@
 {
     "name": "David 20. 5. 2026. 21:08",
+    "version": "0.0.1",
     "description": "",
     "dependencies": {
         "core": "*",
